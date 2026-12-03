@@ -1,9 +1,7 @@
 import '../../data/models/todo_model.dart';
 
 sealed class TodoState {}
-
 final class TodoInitialState extends TodoState {}
-
 final class TodoLoadingState extends TodoState {}
 
 final class TodoLoadedState extends TodoState {
